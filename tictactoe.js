@@ -128,14 +128,15 @@ const gameController = (() => {
     } else {
       this.currentPlayer === this.playerX;
     }
-    currentPlayerField.textContent = "It is " + this.currentPlayer.getName() + "'s turn.";
+    currentPlayerField.textContent =
+      "It is " + this.currentPlayer.getName() + "'s turn.";
   };
 
   const getPlayerFromCharacter = (character) => {};
 
   visibleGameBoard.addEventListener("click", (e) => {
-    if ( ! this.gameOn ) {
-        return;
+    if (!this.gameOn) {
+      return;
     }
     let target = e.target;
     if (target.classList.contains("cell")) {
@@ -151,7 +152,7 @@ const gameController = (() => {
     }
   });
 
-  newGameBtn.addEventListener('click', (e) => {
+  newGameBtn.addEventListener("click", (e) => {
     newGame();
   });
 
@@ -168,7 +169,7 @@ const gameController = (() => {
     gameBoard.clear();
     addPlayerX(playerXField.textContent);
     addPlayerO(playerOField.textContent);
-    this.currentPlayer = this.playerX;    
+    this.currentPlayer = this.playerX;
     this.gameOn = true;
   };
 
