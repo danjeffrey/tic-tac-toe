@@ -1,0 +1,80 @@
+
+#playerXLabel {
+  color: red;
+}
+
+#playerOLabel {
+  color: blue;
+}
+
+#winnerLabel {
+  color: green;
+}
+
+#visibleGameBoard {
+  width: 200px;
+  height: 200px;
+  background-color: #555;
+  padding: 15px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 0px;
+}
+
+.cell {
+  font-size: 2.5em;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  color: white;
+  display: flex;
+  align-items: center; /* vertical alignment */
+  justify-content: center; /* horizontal alignment (optional) */
+
+  border: 2px solid #ddd;
+}
+
+/* Remove outer borders */
+.cell:nth-child(-n + 3) {
+  border-top: none;
+} /* top row */
+.cell:nth-child(3n + 1) {
+  border-left: none;
+} /* left column */
+.cell:nth-child(3n) {
+  border-right: none;
+} /* right column */
+.cell:nth-last-child(-n + 3) {
+  border-bottom: none;
+} /* bottom row */
+
+.boardHeader {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+}
+
+.player {
+  display: grid;
+  grid-template-columns: 90px 300px;
+  align-items: center;
+  height: 40px;
+}
+
+.button {
+  height: 28px;
+}
+
+.playerName {
+  width: 250px;
+}
+
+.currentPlayer {
+  height: 25px;
+}
+
+#boardContainer {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+}
