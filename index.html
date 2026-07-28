@@ -17,34 +17,36 @@
     <h1>Tic-Tac-Toe</h1>
     <div class="boardHeader">
         <div id="playerXRow" class="player">
-            <label class="playerLabel" for="playerX">Player 1 (X):</label>
+            <label class="playerLabel" for="playerX">Player X:</label>
             <input id="playerX" class="playerName" type="text"></input>
         </div>
         <div id="playerORow" class="player">
-            <label class="playerLabel" for="playerO">Player 2 (O):</label>
+            <label class="playerLabel" for="playerO">Player O:</label>
             <input id="playerO" class="playerName" type="text"></input>
         </div>
-        <div class="actionsBar"><button id="newGame" class="button">New Game</button></div>
-        <br />
-        <div id="currentPlayer" class="currentPlayer"></div>
-        <br />
-        <div id="boardContainer">
-            <div id="boardSpacer" class="spacer"></div>
-            <div id="visibleGameBoard" class="gameBoard">
-                <div class="cell" data-row="0" data-col="0"></div>
-                <div class="cell" data-row="0" data-col="2"></div>
-                <div class="cell" data-row="0" data-col="2"></div>
-                <div class="cell" data-row="1" data-col="0"></div>
-                <div class="cell" data-row="1" data-col="1"></div>
-                <div class="cell" data-row="1" data-col="2"></div>
-                <div class="cell" data-row="2" data-col="0"></div>
-                <div class="cell" data-row="2" data-col="1"></div>
-                <div class="cell" data-row="2" data-col="2"></div>
-            </div>
-        </div>
-        <br />
+    </div>
+    <br />
+    <div id="currentPlayer" class="currentPlayer"></div>
+    <br />
+    <div id="gameBoard" class="gameBoard">
+        <div id="cell00" class="cell" data-row="0" data-col="0"></div>
+        <div id="cell01" class="cell" data-row="0" data-col="1"></div>
+        <div id="cell02" class="cell" data-row="0" data-col="2"></div>
+        <div id="cell10" class="cell" data-row="1" data-col="0"></div>
+        <div id="cell11" class="cell" data-row="1" data-col="1"></div>
+        <div id="cell12" class="cell" data-row="1" data-col="2"></div>
+        <div id="cell20" class="cell" data-row="2" data-col="0"></div>
+        <div id="cell21" class="cell" data-row="2" data-col="1"></div>
+        <div id="cell22" class="cell" data-row="2" data-col="2"></div>
+    </div>
+    <br />
+    <div id="winnerDiv" class="winnerDiv">
         <div id="winnerLabel" class="winnerLabel">Winner: </div>
+        <div class="lineSpace"></div>
         <div id="showWinner"></div>
+    </div>
+    <br />
+    <button id="newGame" class="button">New Game</button>
 </body>
 
 </html>
